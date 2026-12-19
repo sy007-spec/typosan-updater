@@ -1,0 +1,101 @@
+{
+  "families": [
+    {
+      "directory": "angler-2",
+      "id": "angler",
+      "labels": [
+        "姜太公渔弦 2.0",
+        "姜太公漁弦 2.0",
+        "Taigong Angler 2.0"
+      ],
+      "roles": {
+        "bold": {
+          "archive": "bold.zip",
+          "face": "Taigong Angler",
+          "fontSha256": "29BA16E63B2B0F69C9520FD5445522D9734CD7F2712B3C9526D81302D8A5A93D",
+          "fontSize": 40422064,
+          "name": "TaigongAngler-Bold.ttf",
+          "sha256": "7A7FA911620EC75C928D010ABD12AFC38C78DF0C7AF99DE5C2EA94E709E8EEB0",
+          "size": 31811300
+        },
+        "display": {
+          "archive": "display.zip",
+          "face": "Taigong Angler Display",
+          "fontSha256": "ADE79E9B0684D1AC9E3C1615C9ACCC2B98F2FE7F009A0CAFD5B0E1F6C48CF38F",
+          "fontSize": 40885608,
+          "name": "TaigongAnglerDisplay-Regular.ttf",
+          "sha256": "280BB97D66385F729F0C855B0CF0337F1F9DF72F4BE7AEEA68960065EB352771",
+          "size": 32074333
+        },
+        "ext": {
+          "archive": "ext.zip",
+          "face": "Taigong Angler Ext",
+          "fontSha256": "7775DF4F8192FB3C88319CED116E49311E815036107A9EC031FF31741E139A97",
+          "fontSize": 41874564,
+          "name": "TaigongAnglerExt-Regular.ttf",
+          "sha256": "36A4D4E53FEC95CB7624C8FF81DC739F49210E7150BD8C4A98A1379B8959632B",
+          "size": 32948989
+        },
+        "regular": {
+          "archive": "regular.zip",
+          "face": "Taigong Angler",
+          "fontSha256": "FC449594F19A74F4BDF26A032C0402E66CCABAF282165F44EB4E66847CE3D05F",
+          "fontSize": 40957464,
+          "name": "TaigongAngler-Regular.ttf",
+          "sha256": "D82E81F36E2ACB8C2D5B3B662191D7F5732BEC35A532013EC767AFB7AE26BD4F",
+          "size": 31588789
+        }
+      }
+    },
+    {
+      "directory": "round-1",
+      "id": "round",
+      "labels": [
+        "姜太公智圆 1.0",
+        "姜太公智圓 1.0",
+        "Taigong Neural Round 1.0"
+      ],
+      "roles": {
+        "bold": {
+          "archive": "bold.zip",
+          "face": "Taigong Neural Round",
+          "fontSha256": "83B7BEA082799945A17D2491686812DA745CD9F8D2B757CD0018C9059D745C42",
+          "fontSize": 30921228,
+          "name": "TaigongNeuralRound-Bold.ttf",
+          "sha256": "AFDA37100523AA65C18C6C86D828EF0A14287315795B85C6D41D9CF858E0B56B",
+          "size": 21049729
+        },
+        "display": {
+          "archive": "display.zip",
+          "face": "Taigong Neural Pulse",
+          "fontSha256": "A976657BD2FE3083011A185AFBCD3483C168CE4823BC3671CE44EF802C6F91D0",
+          "fontSize": 31398760,
+          "name": "TaigongNeuralPulse-Regular.ttf",
+          "sha256": "277A1D14BDED0DB063C3F9B53F837AA34115E136C1D254B2371E774D3B7E36CB",
+          "size": 21226826
+        },
+        "ext": {
+          "archive": "ext.zip",
+          "face": "Taigong Neural Ext",
+          "fontSha256": "AE0CE4EF38C7421A2888DD390584516A4F52B520005F1B740DD79368208AD289",
+          "fontSize": 32321564,
+          "name": "TaigongNeuralExt-Regular.ttf",
+          "sha256": "B7C9BD387549EE2D3B35F25F9D6AE0DE346DF80B2478CE43C9636DD6AB182F0A",
+          "size": 21559270
+        },
+        "regular": {
+          "archive": "regular.zip",
+          "face": "Taigong Neural Round",
+          "fontSha256": "B07086AEB213BB0E3885C79E4B5C5C3C6B9ACF46ABA742F78F536E306CD0F70A",
+          "fontSize": 31019900,
+          "name": "TaigongNeuralRound-Regular.ttf",
+          "sha256": "2C441BA2F7CC541C81488ECD929F4B50FDDD97A3AC7857DA50790B864439A122",
+          "size": 20742148
+        }
+      }
+    }
+  ],
+  "revision": 1,
+  "schema": 1,
+  "signature": "7AE87144D8C810012EFBF57B491BCAD4D2BA9D9A6AB60C0B0E35058978FF875EB468A26A02796C2385B35EDB83E6553D7E8C55B557690CB7EEFAF06EF80116CE"
+}

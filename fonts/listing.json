@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "families": [
+    {
+      "id": "angler",
+      "directory": "angler-2",
+      "labels": ["姜太公渔弦 2.0", "姜太公漁弦 2.0", "Taigong Angler 2.0"],
+      "faces": {
+        "regular": "Taigong Angler",
+        "bold": "Taigong Angler",
+        "display": "Taigong Angler Display",
+        "ext": "Taigong Angler Ext"
+      }
+    },
+    {
+      "id": "round",
+      "directory": "round-1",
+      "labels": ["姜太公智圆 1.0", "姜太公智圓 1.0", "Taigong Neural Round 1.0"],
+      "faces": {
+        "regular": "Taigong Neural Round",
+        "bold": "Taigong Neural Round",
+        "display": "Taigong Neural Pulse",
+        "ext": "Taigong Neural Ext"
+      }
+    }
+  ]
+}
