@@ -1,7 +1,7 @@
 {
-  "notes": "Typosan 1.0.65。写文稿时可以直接创建间刻任务：选「任务 → 创建任务…」（Alt+Shift+N），或用选中文字后的工具栏、右键菜单和段落手柄。一行、多行清单和表格单元格都可以，清单的层级和勾选状态会保留。创建后文稿中的这一行就与任务关联，可以直接改状态，也可以在任务操作记录中撤销。",
-  "sha256": "BDC9C19316BB8ABA4D8EFC52EA8E71D732BB94A49FA34AF4EEF4FE9A83F8ECFC",
-  "signature": "D5B028DBEAF9DE229FA302C91FB014549494074DB7E8C24EE8F75787B10D32B1B51D938CBA2CFCF4FF8E026FDCBC35F5D205463F5EE8EFE6A445593B168DD333",
-  "size": 9903104,
-  "version": "1.0.65"
+  "notes": "Typosan 1.0.66。任务中枢的世界图与间刻一致：上方可以切换气泡、中枢和 OKR 三种视图，每种都能打开或关闭四象限。OKR 可以显示为墙体或网状，把任务拖到目标或关键结果上即可关联。左侧列表只显示画面中看得到的任务，随缩放变化，也可以在「全部任务」中只看一个象限。",
+  "sha256": "95C9AE415C384CB4DBA6DA6C937F40B4882969F7B292B19C2AF94DDFBDD4422A",
+  "signature": "F865FCAD8F4A00DED3B7356194DACF2EE10408A74CB63EB9C2FAB5C08275C816FFAC578B9547788E19F037EEBD0F511246272FF241F4B4C8BC826EDEF9148324",
+  "size": 10128384,
+  "version": "1.0.66"
 }
